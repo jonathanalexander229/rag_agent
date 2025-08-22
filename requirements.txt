@@ -1,0 +1,27 @@
+# Core dependencies
+pyyaml>=6.0
+asyncio>=3.4.3
+
+# LLM and embeddings
+ollama>=0.4.0
+
+# Vector storage
+chromadb>=0.5.0
+
+# Graph and analysis
+networkx>=3.0
+
+# CLI and utilities
+click>=8.0
+rich>=13.0
+tabulate>=0.9.0
+
+# Optional: for enhanced text processing
+nltk>=3.8
+spacy>=3.7
+
+# Development and testing (optional)
+pytest>=7.0
+pytest-asyncio>=0.23.0
+black>=23.0
+flake8>=6.0

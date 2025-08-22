@@ -1,0 +1,40 @@
+# Simplified RAG Agent Configuration
+
+# LLM Settings
+llm:
+  provider: "ollama"
+  model: "granite3.2:8b"
+  temperature: 0.1
+  max_tokens: 4000
+  base_url: "http://localhost:11434"
+
+# Embeddings (always local for privacy)
+embeddings:
+  model: "nomic-embed-text"
+
+# Agent Behavior
+agent:
+  max_reflection_steps: 6
+  auto_strategy: true
+  enable_critique_loop: true
+  
+# Retrieval Settings
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+  
+# Storage
+storage:
+  vector_store: "vector_store"
+  cache_dir: ".cache"
+  
+# Strategy Selection Weights
+strategy_weights:
+  graph_based: 1.0      # For specific entity queries
+  vector_search: 1.0    # For general queries
+  comprehensive: 0.8    # For architectural queries (slower but thorough)
+
+# Privacy (simplified)
+privacy:
+  local_only: true
+  sanitize_paths: false
